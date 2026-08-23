@@ -34,14 +34,20 @@ return {
     config = function()
       require("mason").setup()
       require("mason-lspconfig").setup({
-        ensure_installed = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server"}, 
+        ensure_installed = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server" }, 
       })
 
-	local lspconfig = require("lspconfig")
-	local capabilities = require("cmp_nvim_lsp").default_capabilities()
+      -- No Neovim 0.11, o nvim-lspconfig injeta os padrões automaticamente.
+      -- NÃO chame require("lspconfig").
+      local capabilities = require("cmp_nvim_lsp").default_capabilities()
+      local servers = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server" }
 
-	local servers = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls" }
-	for _, lsp in ipairs(servers) do vim.lsp.config[lsp] = vim.tbl_deep_extend("force", vim.lsp.config[lsp] or {}, {capabilities = capabilities})
+      for _, lsp in ipairs(servers) do
+        vim.lsp.config[lsp] = vim.tbl_deep_extend(
+          "force",
+          vim.lsp.config[lsp] or {},
+          { capabilities = capabilities }
+        )
         vim.lsp.enable(lsp)
       end 
     end,
@@ -56,16 +62,29 @@ return {
       local cmp = require("cmp")
 
       cmp.setup({
-		snippet = {
+        snippet = {
           expand = function(args)
             vim.snippet.expand(args.body)
           end,
         },
         mapping = cmp.mapping.preset.insert({
-          ['<C-Space>'] = cmp.mapping.complete(), -- Força o menu a abrir
-          ['<CR>'] = cmp.mapping.confirm({ select = true }), -- Confirma com Enter
-          ['<Tab>'] = cmp.mapping.select_next_item(), -- Desce na lista com Tab
-          ['<S-Tab>'] = cmp.mapping.select_prev_item(), -- Sobe na lista com Shift+Tab
+          ['<C-Space>'] = cmp.mapping.complete(),
+          ['<CR>'] = cmp.mapping.confirm({ select = true }),
+          -- O fallback evita que o Tab quebre a indentação normal
+          ['<Tab>'] = cmp.mapping(function(fallback)
+            if cmp.visible() then
+              cmp.select_next_item()
+            else
+              fallback()
+            end
+          end, { 'i', 's' }),
+          ['<S-Tab>'] = cmp.mapping(function(fallback)
+            if cmp.visible() then
+              cmp.select_prev_item()
+            else
+              fallback()
+            end
+          end, { 'i', 's' }),
         }),
         sources = cmp.config.sources({
           { name = 'nvim_lsp' },
@@ -73,6 +92,7 @@ return {
       })
     end,
   },
+
 	{
 		"folke/tokyonight.nvim",
 		lazy = false,
