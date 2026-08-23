@@ -1,0 +1,53 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Inter", "JetBrains Mono", "Font Awesome 6 Free", "Noto Sans", sans-serif;
+    font-size: 14px;
+    min-height: 0;
+}
+
+#waybar {
+    background: #000000;
+    color: #ffffff;
+    
+}
+
+#workspaces button {
+    background: transparent;
+    color: #ffffff;
+}
+
+#workspaces button.active {
+    background: #ffffff;
+    color: #000000;
+}
+
+#clock {
+    font-weight: 500;
+}
+
+.modules-right .module{
+    margin-left: 10px;
+    padding-left: 2px;
+    padding-right: 2px;
+}
+
+#custom-power {
+    padding-right: 10px;
+}
+
+#custom-shutdown:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#custom-suspend:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#custom-reboot:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
