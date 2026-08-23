@@ -17,7 +17,7 @@ return {
     event = { "BufReadPost", "BufNewFile" },
     config = function()
       require("nvim-treesitter.configs").setup({
-        ensure_installed = { "c", "lua", "vim", "vimdoc", "python", "java", "go", "javascript", "kotlin"},
+        ensure_installed = { "c", "lua", "vim", "vimdoc", "python", "java", "go", "javascript", "kotlin", "rust"},
         highlight = { enable = true },
       })
     end,
@@ -34,13 +34,13 @@ return {
     config = function()
       require("mason").setup()
       require("mason-lspconfig").setup({
-        ensure_installed = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server" }, 
+        ensure_installed = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server", "rust_analyzer"}, 
       })
 
       -- No Neovim 0.11, o nvim-lspconfig injeta os padrões automaticamente.
       -- NÃO chame require("lspconfig").
       local capabilities = require("cmp_nvim_lsp").default_capabilities()
-      local servers = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server" }
+      local servers = { "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server", "rust_analyzer"}
 
       for _, lsp in ipairs(servers) do
         vim.lsp.config[lsp] = vim.tbl_deep_extend(
