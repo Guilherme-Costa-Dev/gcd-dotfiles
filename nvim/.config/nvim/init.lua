@@ -2,9 +2,9 @@ require("config.lazy")
 require("guilherme.remap")
 
 -- config do tamanho da tabulação
-vim.opt.tabstop = 2
-vim.opt.shiftwidth = 2
-vim.opt.softtabstop = 2
+vim.opt.tabstop = 4
+vim.opt.shiftwidth = 4
+vim.opt.softtabstop = 4
 
 -- mostrar numero de linhas relativo e numero de linhas absoluto
 vim.opt.number = true
