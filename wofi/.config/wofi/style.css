@@ -3,9 +3,9 @@ window {
 }
 
 #outer-box {
-    margin: 5px;
+	margin: 5px;
     padding: 10px;
-    border-radius: 12px;
+    border-radius: 22px;
     background-color: #000000;
     color: #ffffff;
     font-family: "JetBrains Mono", sans-serif;

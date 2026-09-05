@@ -9,3 +9,5 @@ insensitive=true
 prompt=
 allow_images=true
 image_size=24
+location=top
+
