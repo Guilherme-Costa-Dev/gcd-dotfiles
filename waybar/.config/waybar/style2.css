@@ -1,0 +1,39 @@
+* {
+    border: none;
+    border-radius: 0;
+    font-family: "Inter", "JetBrains Mono", "Font Awesome 6 Free", "Noto Sans", sans-serif;
+    font-size: 14px;
+    min-height: 0;
+	margin-top: 1px;
+	margin-left: 2px;
+	margin-right: 2px;
+}
+
+#waybar {
+	color: #ffffff;
+	background: transparent;
+}
+
+#workspaces button {
+    color: #757575;
+	font-weight: 500;
+}
+
+#workspaces button.active {
+    color: #ffffff;
+}
+
+#clock {
+    font-weight: 500;
+}
+
+.module {
+	border: 2px solid #ffffff;
+	border-radius: 20px;
+	background: #000000;
+	padding-left: 10px;
+	padding-right: 10px;
+}
+
+
+

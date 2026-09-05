@@ -72,7 +72,7 @@ hl.on("hyprland.start", function()
 end)
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("cd bico-go/ && go run main.go")
+	hl.exec_cmd("cd bico-go/ && ./main")
 end)
 hl.on("hyprland.start", function()
 	hl.exec_cmd("tailscale funnel --bg 8080")
