@@ -11,15 +11,16 @@ window {
     font-family: "JetBrains Mono", sans-serif;
     font-size: 14px;
     box-shadow: none;
+	border: 2px solid #ffffff;
 }
 
 #input {
     margin: 10px;
-    border-radius: 8px;
+    border-radius: 14px;
     color: #ffffff;
     background-color: transparent;
     padding: 8px 12px;
-    border: 1px solid #ffffff;
+    border: 2px solid #ffffff;
     box-shadow: none;
 }
 
