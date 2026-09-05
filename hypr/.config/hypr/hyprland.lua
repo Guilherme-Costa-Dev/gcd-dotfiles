@@ -72,11 +72,10 @@ hl.on("hyprland.start", function()
 end)
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("cd ~/bico-go && ./main &")
+	hl.exec_cmd("cd bico-go/ && go run main.go")
 end)
-
 hl.on("hyprland.start", function()
-	hl.exec_cmd("sleep 2 && lt --port 8080 --subdomain bicogoapi &")
+	hl.exec_cmd("tailscale funnel --bg 8080")
 end)
 
 -------------------------------
