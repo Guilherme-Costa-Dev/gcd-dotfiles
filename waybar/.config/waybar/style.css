@@ -3,6 +3,7 @@
     font-family: "Inter", "JetBrains Mono", "Font Awesome 6 Free", "Noto Sans", sans-serif;
     font-size: 14px;
 	font-weight: 500;
+	border-radius: 0;
 }
 
 #waybar {
@@ -13,7 +14,6 @@
 #workspaces button.active {
     background: #ffffff;
     color: #000000;
-	border-radius: 0;
 }
 
 .modules-right {
