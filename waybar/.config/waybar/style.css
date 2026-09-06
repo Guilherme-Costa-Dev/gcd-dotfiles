@@ -1,9 +1,7 @@
 * {
     border: none;
-    border-radius: 0;
     font-family: "Inter", "JetBrains Mono", "Font Awesome 6 Free", "Noto Sans", sans-serif;
     font-size: 14px;
-    min-height: 0;
 	font-weight: 500;
 }
 
@@ -15,6 +13,7 @@
 #workspaces button.active {
     background: #ffffff;
     color: #000000;
+	border-radius: 0;
 }
 
 .modules-right {
