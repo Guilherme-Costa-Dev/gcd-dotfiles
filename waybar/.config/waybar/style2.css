@@ -7,6 +7,7 @@
 	margin-top: 1px;
 	margin-left: 2px;
 	margin-right: 2px;
+	font-weight: 500;
 }
 
 #waybar {
@@ -16,23 +17,32 @@
 
 #workspaces button {
     color: #757575;
-	font-weight: 500;
 }
 
 #workspaces button.active {
     color: #ffffff;
 }
 
-#clock {
-    font-weight: 500;
-}
-
 .module {
-	border: 2px solid #ffffff;
-	border-radius: 20px;
+	border-radius: 22px;
 	background: #000000;
 	padding-left: 10px;
 	padding-right: 10px;
+}
+
+#custom-shutdown:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#custom-suspend:hover {
+    background-color: #ffffff;
+    color: #000000;
+}
+
+#custom-reboot:hover {
+    background-color: #ffffff;
+    color: #000000;
 }
 
 
