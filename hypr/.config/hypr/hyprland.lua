@@ -78,6 +78,10 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("tailscale funnel --bg 8080")
 end)
 
+hl.on("hyprland.start", function()
+	hl.exec_cmd("/home/guilherme/.cargo/bin/pontue-scrapper")
+end)
+
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
@@ -300,8 +304,9 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("makoctl dismiss"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprshot -m region -o ~/Imagens/screenshots/"))
 --area de transferencia
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
---localsend
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("localsend"))
+-- tira print e extrai o texto da imagem
+hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("/home/guilherme/.cargo/bin/printext por+eng"))
 
 -- Move focus with mainMod + arrow keys
 hl.bind(mainMod .. " + a", hl.dsp.focus({ direction = "left" }))
@@ -325,7 +330,7 @@ end
 
 -- Example special workspace (scratchpad)
 -- hl.bind(mainMod .. " + S",         hl.dsp.workspace.toggle_special("magic"))
-hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
+-- hl.bind(mainMod .. " + SHIFT + S", hl.dsp.window.move({ workspace = "special:magic" }))
 
 -- Scroll through existing workspaces with mainMod + scroll
 hl.bind(mainMod .. " + mouse_down", hl.dsp.focus({ workspace = "e+1" }))
