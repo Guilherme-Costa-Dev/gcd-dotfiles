@@ -34,7 +34,6 @@ hl.monitor({
 local terminal = "kitty"
 local fileManager = "nautilus"
 local menu = "wofi"
-local waybar = "waybar"
 local wallpaperManager = "waypaper"
 
 -------------------
