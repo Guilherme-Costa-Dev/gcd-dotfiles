@@ -303,6 +303,10 @@ hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("makoctl dismiss"))
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprshot -m region -o ~/Imagens/screenshots/"))
 --area de transferencia
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
+hl.bind(
+	mainMod .. " + ALT + V",
+	hl.dsp.exec_cmd("cliphist wipe && cliphist list | wofi --dmenu | cliphist decode | wl-copy")
+)
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("localsend"))
 -- tira print e extrai o texto da imagem
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("/home/guilherme/.cargo/bin/printext por+eng"))
