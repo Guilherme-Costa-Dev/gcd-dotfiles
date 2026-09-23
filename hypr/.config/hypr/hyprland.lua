@@ -71,14 +71,14 @@ hl.on("hyprland.start", function()
 end)
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("cd projects/bico-go/ && ./bico-go")
+	hl.exec_cmd("cd repos/bico-go/ && ./bico-go")
 end)
 hl.on("hyprland.start", function()
 	hl.exec_cmd("tailscale funnel --bg 8080")
 end)
 
 hl.on("hyprland.start", function()
-	hl.exec_cmd("./projects/rust-pontue-scrapper/target/release/rust-pontue-scrapper")
+	hl.exec_cmd("./repos/rust-pontue-scrapper/target/release/rust-pontue-scrapper")
 end)
 
 -------------------------------
