@@ -1,0 +1,8 @@
+[Unit]
+Description=Rust Pontue Scrapper
+After=network-online.target
+
+[Service]
+Type=oneshot
+ExecStart=%h/.cargo/bin/rust-pontue-scrapper
+Environment="USER=%u"
