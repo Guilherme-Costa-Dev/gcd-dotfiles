@@ -65,17 +65,6 @@ hl.on("hyprland.start", function()
 	hl.exec_cmd("wl-paste --type image --watch cliphist store")
 end)
 
-hl.on("hyprland.start", function()
-	hl.exec_cmd("cd repos/bico-go/ && ./bico-go")
-end)
-hl.on("hyprland.start", function()
-	hl.exec_cmd("tailscale funnel --bg 8080")
-end)
-
-hl.on("hyprland.start", function()
-	hl.exec_cmd("./repos/rust-pontue-scrapper/target/release/rust-pontue-scrapper")
-end)
-
 -------------------------------
 ---- ENVIRONMENT VARIABLES ----
 -------------------------------
