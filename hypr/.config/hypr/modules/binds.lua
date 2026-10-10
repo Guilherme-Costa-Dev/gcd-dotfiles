@@ -13,6 +13,16 @@ local wallpaperManager = programs.wallpaperManager
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
+-- With the scrolling layout, when a window is fullscreen/maximized the focused
+-- window is "stuck": by default hl.dsp.focus({ direction }) only seeks other
+-- monitors. Enabling this lets SUPER + A / D switch to the other windows on the
+-- same workspace even while one of them is maximized.
+hl.config({
+	binds = {
+		movefocus_cycles_fullscreen = true,
+	},
+})
+
 -------------------------------
 ---- APPLICATIONS / LAUNCHERS ----
 -------------------------------
@@ -28,6 +38,8 @@ hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("localsend"))
 local closeWindowBind = hl.bind(mainMod .. " + X", hl.dsp.window.close())
 -- closeWindowBind:set_enabled(false)
 hl.bind(mainMod .. " + J", hl.dsp.layout("togglesplit")) -- dwindle only
+-- Use mode = "fullscreen" instead to cover the entire screen (bars included).
+hl.bind(mainMod .. " + F", hl.dsp.window.fullscreen({ mode = "maximized", action = "toggle" }))
 --hl.bind(mainMod .. " + V", hl.dsp.window.float({ action = "toggle" }))
 --hl.bind(mainMod .. " + P", hl.dsp.window.pseudo())
 
