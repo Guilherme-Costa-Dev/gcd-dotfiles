@@ -28,7 +28,6 @@ hl.config({
 -------------------------------
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 hl.bind(mainMod .. " + P", hl.dsp.exec_cmd(wallpaperManager))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("localsend"))
 
@@ -84,18 +83,14 @@ hl.bind(mainMod .. " + mouse_up", hl.dsp.focus({ workspace = "e-1" }))
 ----------------
 ---- UTILITIES ----
 ----------------
---ignorar notificacao
-hl.bind(mainMod .. " + SPACE", hl.dsp.exec_cmd("makoctl dismiss"))
 --tira print
 hl.bind(mainMod .. " + S", hl.dsp.exec_cmd("hyprshot -m region -o ~/Imagens/screenshots/"))
 --area de transferencia
 hl.bind(mainMod .. " + V", hl.dsp.exec_cmd("cliphist list | wofi --dmenu | cliphist decode | wl-copy"))
-hl.bind(
-	mainMod .. " + ALT + V",
-	hl.dsp.exec_cmd("cliphist wipe && cliphist list | wofi --dmenu | cliphist decode | wl-copy")
-)
 -- tira print e extrai o texto da imagem
 hl.bind(mainMod .. " + SHIFT + S", hl.dsp.exec_cmd("/home/guilherme/.cargo/bin/printext por+eng"))
+-- apps menu
+hl.bind(mainMod .. " + R", hl.dsp.exec_cmd(menu))
 
 ----------------------
 ---- SESSION / POWER ----
