@@ -10,7 +10,11 @@ hl.config({
 		kb_options = "",
 		kb_rules = "",
 
-		follow_mouse = 1,
+		-- Moving the cursor does not change window focus. Clicking still focuses.
+		follow_mouse = 0,
+
+		-- Also avoid focus changes when the cursor crosses floating/tiled boundaries.
+		float_switch_override_focus = 0,
 
 		sensitivity = 0.15, -- -1.0 - 1.0, 0 means no modification.
 		accel_profile = "flat",
