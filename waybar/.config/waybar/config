@@ -1,12 +1,13 @@
 {
     "layer": "top",
-    "position": "top",
-    "height": 32,
+	"position": "bottom",
+    "height": 35,
 	"spacing": 5,
+	"padding-bottom": 2,
 
     "modules-left": ["hyprland/workspaces"],
-    "modules-center": ["clock"],
-    "modules-right": ["cpu", "custom/gpu", "memory", "network", "pulseaudio", "bluetooth", "group/power"],
+	"modules-center": ["clock"],
+	"modules-right": ["cpu", "custom/gpu", "memory", "network", "pulseaudio", "bluetooth", "group/power"],
 
     "hyprland/workspaces": {
         "format": "{name}",
