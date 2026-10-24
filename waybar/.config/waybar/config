@@ -1,6 +1,6 @@
 {
     "layer": "top",
-	"position": "bottom",
+	"position": "top",
     "height": 35,
 	"spacing": 5,
 	"padding-bottom": 2,
