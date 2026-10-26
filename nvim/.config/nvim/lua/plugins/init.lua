@@ -118,7 +118,7 @@ return {
 		priority = 1000,
 		config = function()
 			require("tokyonight").setup({
-				transparent = false,
+				transparent = true,
 			})
 			vim.cmd("colorscheme tokyonight-night")
 		end,
@@ -140,7 +140,7 @@ return {
 				},
 				filesystem = {
 					filtered_items = {
-						visible = false, -- arquivos ocultos
+						visible = true, -- arquivos ocultos
 					},
 				},
 			})

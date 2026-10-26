@@ -56,8 +56,11 @@ hl.bind(mainMod .. " + d", hl.dsp.focus({ direction = "right" }))
 --hl.bind(mainMod .. " + s",  hl.dsp.focus({ direction = "down" }))
 
 -- Mover janelas de uma mesma workspace
-hl.bind(mainMod .. " + SHIFT + a", hl.dsp.window.move({ direction = "left" }))
-hl.bind(mainMod .. " + SHIFT + d", hl.dsp.window.move({ direction = "right" }))
+-- In the scrolling layout, window.move({ direction }) would push the window
+-- into the neighboring column and stack it vertically. swapcol reorders the
+-- columns instead, keeping windows side by side.
+hl.bind(mainMod .. " + SHIFT + a", hl.dsp.layout("swapcol l"))
+hl.bind(mainMod .. " + SHIFT + d", hl.dsp.layout("swapcol r"))
 --hl.bind(mainMod .. " + SHIFT + w", hl.dsp.window.move({ direction = "up" }))
 --hl.bind(mainMod .. " + SHIFT + s", hl.dsp.window.move({ direction = "down" }))
 
