@@ -21,6 +21,7 @@ return {
 			require("nvim-treesitter.configs").setup({
 				ensure_installed = {
 					"c",
+					"cpp",
 					"lua",
 					"vim",
 					"vimdoc",
@@ -48,6 +49,7 @@ return {
 			require("mason").setup()
 			require("mason-lspconfig").setup({
 				ensure_installed = {
+					"clangd",
 					"lua_ls",
 					"pyright",
 					"ts_ls",
@@ -61,8 +63,7 @@ return {
 			-- No Neovim 0.11, o nvim-lspconfig injeta os padrões automaticamente.
 			-- NÃO chame require("lspconfig").
 			local capabilities = require("cmp_nvim_lsp").default_capabilities()
-			local servers =
-				{ "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server", "rust_analyzer" }
+			local servers = { "clangd", "lua_ls", "pyright", "ts_ls", "gopls", "jdtls", "kotlin_language_server", "rust_analyzer" }
 
 			for _, lsp in ipairs(servers) do
 				vim.lsp.config[lsp] =
