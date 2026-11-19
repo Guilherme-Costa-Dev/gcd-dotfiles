@@ -1,11 +1,11 @@
 [Unit]
-Description=bico-go
+Description=bicoAPI
 After=network-online.target
 
 [Service]
 Type=simple
-WorkingDirectory=/home/guilherme/repos/bico-go/
-ExecStart=/home/guilherme/repos/bico-go/bico-go
+WorkingDirectory=/home/guilherme/repos/GO_BICO/
+ExecStart=/home/guilherme/repos/GO_BICO/bicoAPI
 ExecStartPost=/usr/bin/tailscale funnel --bg 8080
 Restart=always
 RestartSec=5
