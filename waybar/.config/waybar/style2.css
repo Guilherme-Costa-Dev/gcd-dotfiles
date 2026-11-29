@@ -30,17 +30,21 @@
 	padding-right: 10px;
 }
 
-#custom-shutdown:hover {
+/* Waybar 0.16: o :hover fica no GtkBox interno do módulo custom, não no label */
+#custom-shutdown:hover,
+box:hover > #custom-shutdown {
     background-color: #ffffff;
     color: #000000;
 }
 
-#custom-suspend:hover {
+#custom-suspend:hover,
+box:hover > #custom-suspend {
     background-color: #ffffff;
     color: #000000;
 }
 
-#custom-reboot:hover {
+#custom-reboot:hover,
+box:hover > #custom-reboot {
     background-color: #ffffff;
     color: #000000;
 }
