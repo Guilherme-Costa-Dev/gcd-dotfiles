@@ -6,8 +6,8 @@
 	"padding-bottom": 2,
 
     "modules-left": ["hyprland/workspaces"],
-	"modules-center": ["clock"],
-	"modules-right": ["cpu", "custom/gpu", "memory", "network", "pulseaudio", "bluetooth", "group/power"],
+	"modules-center": [],
+	"modules-right": ["cpu", "custom/gpu", "memory", "network", "pulseaudio", "bluetooth", "group/power", "clock"],
 
     "hyprland/workspaces": {
         "format": "{name}",
