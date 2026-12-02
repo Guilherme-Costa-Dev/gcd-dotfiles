@@ -5,7 +5,7 @@ window {
 #outer-box {
 	margin: 5px;
     padding: 10px;
-    background-color: #000000;
+    background-color: rgba(0,0,0,0.9);
     color: #ffffff;
     font-family: "JetBrains Mono", sans-serif;
     font-size: 14px;

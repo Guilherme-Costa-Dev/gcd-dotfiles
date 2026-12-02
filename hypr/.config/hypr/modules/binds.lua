@@ -9,7 +9,6 @@ local programs = require("modules.variables")
 local terminal = programs.terminal
 local fileManager = programs.fileManager
 local menu = programs.menu
-local wallpaperManager = programs.wallpaperManager
 
 local mainMod = "SUPER" -- Sets "Windows" key as main modifier
 
@@ -28,8 +27,8 @@ hl.config({
 -------------------------------
 hl.bind(mainMod .. " + Q", hl.dsp.exec_cmd(terminal))
 hl.bind(mainMod .. " + E", hl.dsp.exec_cmd(fileManager))
-hl.bind(mainMod .. " + P", hl.dsp.exec_cmd(wallpaperManager))
 hl.bind(mainMod .. " + Z", hl.dsp.exec_cmd("localsend"))
+hl.bind(mainMod .. " + P", hl.dsp.exec_cmd("qs -n -c wallpaper"))
 
 ---------------------
 ---- WINDOW MANAGEMENT ----
