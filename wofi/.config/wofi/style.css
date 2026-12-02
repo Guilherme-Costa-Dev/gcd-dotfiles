@@ -9,8 +9,8 @@ window {
     color: #ffffff;
     font-family: "JetBrains Mono", sans-serif;
     font-size: 14px;
-    box-shadow: none;
-	border: 2px solid #ffffff;
+	border: 3px solid #ffffff;
+	border-radius: 30px;
 }
 
 #input {
@@ -19,7 +19,7 @@ window {
     background-color: transparent;
     padding: 8px 12px;
     border: 2px solid #ffffff;
-    box-shadow: none;
+	border-radius: 5px;
 }
 
 #inner-box {
@@ -30,6 +30,7 @@ window {
 
 #entry {
     padding: 8px 12px;
+	border-radius: 5px;
 }
 
 #entry:selected {
