@@ -7,7 +7,14 @@
 
     "modules-left": ["hyprland/workspaces"],
 	"modules-center": [],
-	"modules-right": ["cpu", "custom/gpu", "memory", "network", "pulseaudio", "bluetooth", "group/power", "clock"],
+	"modules-right": ["cpu", "custom/gpu", "memory", "disk", "network", "pulseaudio", "bluetooth", "group/power", "clock"],
+
+	"disk": {
+		"interval": 30,
+		"path": "/",
+		"format": "DISK {percentage_used}%",
+		"tooltip-format": "{path}\nUsado: {used} / {total}\nLivre: {free}"
+	},
 
     "hyprland/workspaces": {
         "format": "{name}",
@@ -40,8 +47,7 @@
 
     "memory": {
         "interval": 2,
-        "format": "RAM {used:.2f}G",
-        "tooltip": true
+        "format": "RAM {used:.2f}G"
     },
 
     "network": {
