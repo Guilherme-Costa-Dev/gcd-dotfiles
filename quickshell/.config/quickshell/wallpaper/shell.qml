@@ -41,7 +41,7 @@ PanelWindow {
         anchors.centerIn: parent
         width: Math.min(parent.width - 80, 980)
         height: Math.min(parent.height - 80, 620)
-        radius: 30
+        radius: 2
         color: Qt.rgba(0, 0, 0, 0.85)
         border.width: 3
 		border.color: Qt.rgba(255,255,255)
@@ -89,7 +89,7 @@ PanelWindow {
 
                 readonly property bool current: GridView.isCurrentItem
                 readonly property bool big: fileSize > win.previewLimit
-                readonly property int thumbRadius: 14
+                readonly property int thumbRadius: 2
 
                 ClippingRectangle {
                     id: thumb
